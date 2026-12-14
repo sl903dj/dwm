@@ -99,6 +99,7 @@ static const char *screenshot[] = { "flameshot", "gui", NULL };
 static const char *delayedscreenshot[] = { "flameshot", "gui", "-d", "2000", NULL };
 static const char *screenlock[] = { "lock.sh", NULL };
 static const char *wechattoggle[] = { "wechattoggle.sh", NULL };
+static const char *live2Dtoggle[] = { "start.sh", "toggle", NULL };
 
 #include "movestack.c"
 static const Key keys[] = {
@@ -117,6 +118,7 @@ static const Key keys[] = {
 	{ MODKEY|ShiftMask,             XK_f,      spawn,          {.v = fsearchcmd} },
 	{ MODKEY,                       XK_grave,  togglescratch,  {.v = scratchpadcmd } },
 	{ MODKEY,                       XK_w,      spawn,          {.v = wechattoggle } },
+	{ MODKEY|ShiftMask,             XK_p,      spawn,          {.v = live2Dtoggle } },
 	{ MODKEY,                       XK_b,      togglebar,      {0} },
 	{ MODKEY,                       XK_j,      focusstack,     {.i = +1 } },
 	{ MODKEY,                       XK_k,      focusstack,     {.i = -1 } },
